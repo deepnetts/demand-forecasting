@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.example</groupId>
+    <artifactId>demand-forecasting</artifactId>
+    <version>0.1.0-SNAPSHOT</version>
+    <name>demand-forecasting</name>
+    <description>Demand forecasting example with Deep Netts and synthetic sales data</description>
+
+    <properties>
+        <!-- Deep Netts 4.x is compiled for Java 25 -->
+        <maven.compiler.release>25</maven.compiler.release>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <deepnetts.version>4.0.5</deepnetts.version>
+        <exec.mainClass>com.example.demandforecasting.DemandForecastingApp</exec.mainClass>
+    </properties>
+
+    <dependencyManagement>
+        <dependencies>
+            <dependency>
+                <groupId>org.json</groupId>
+                <artifactId>json</artifactId>
+                <version>20260814</version>
+            </dependency>
+        </dependencies>
+    </dependencyManagement>
+
+    <dependencies>
+        <dependency>
+            <groupId>com.deepnetts</groupId>
+            <artifactId>deepnetts-core</artifactId>
+            <version>${deepnetts.version}</version>
+        </dependency>
+    </dependencies>
+</project>
